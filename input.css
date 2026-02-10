@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: #06B7D3;
+  --color-secondary: #8BC442;
+  --color-danger: #EBEDE8;
+  --color-highlight: rgb(215 235 235);
+  --color-slate: #5D646A;
+
+--shadow-custom-lg: 0 4px 12px rgba(6, 183, 211, 0.25);
+
+  --height-80vh: 80vh;
+}
+
+/* Custom CSS */
+.hero-banner {
+  background-image: url('./tailwind-practice/images/image01.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.head-h1 {
+  animation: slideDown 2s ease-out forwards;
+}
+/* input.css */
+.underline-hover-right {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-hover-right::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px; /* underline thickness */
+  background-color: #06B7D3; /* underline color */
+  transition: transform 0.3s ease;
+  transform-origin: left center;
+}
+
+.underline-hover-right:hover::after {
+  transform: translateX(10px); /* underline right shift on hover */
+}
+
+  
