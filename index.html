@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Breeze</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" /><!-- jQuery -->
+
+
+
+  <!-- Tailwind Output CSS -->
+  <link rel="stylesheet" href="../output.css">
+</head>
+
+<body class="font-[Poppins]">
+  <!-- navbar -->
+
+  <!-- HERO SECTION -->
+
+  <section class="relative hero-banner h-80vh bg-cover bg-center">
+    <!-- Navbar -->
+    <nav class="absolute top-0 left-0 w-full text-white z-50 pt-4">
+      <div class="container max-w-7xl mx-auto px-4 flex justify-between items-center">
+
+        <!-- Logo -->
+        <div class="my-logo">
+          <a href="#"><img src="../tailwind-practice/images/logo.svg" class="h-16" alt="logo"></a>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-4 items-center">
+          <a href="#" class="text-lg px-3 py-2 hover:text-primary transition duration-300">Home</a>
+          <a href="#" class="text-lg px-3 py-2 hover:text-primary transition duration-300">About</a>
+          <a href="#" class="text-lg px-3 py-2 hover:text-primary transition duration-300">Blog</a>
+          <a href="#" class="text-lg px-3 py-2 hover:text-primary transition duration-300">Services</a>
+          <a href="#" class="text-lg px-3 py-2 hover:text-primary transition duration-300">Contact Us</a>
+        </div>
+
+        <!-- Desktop Contact Button -->
+        <div class="hidden md:block ml-5">
+          <a href="#"
+            class="text-lg px-4 py-2 transition duration-300 border-2 border-transparent rounded-full bg-gradient-to-r from-secondary to-primary hover:from-transparent hover:to-transparent hover:text-primary hover:border-white ">
+            Contact Us
+          </a>
+        </div>
+
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-button" class="text-white"><img src="../tailwind-practice/images/mobile-menu.svg" alt="mobile-menu"  class="w-10 h-10"></button>
+        </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-primary/98 absolute top-full left-0  w-full text-center py-4 space-y-2 ">
+      <a href="#" class="block text-white px-3 py-2 hover:text-secondary transition duration-300">Home</a>
+      <a href="#" class="block text-white px-3 py-2 hover:text-secondary transition duration-300">About</a>
+      <a href="#" class="block text-white px-3 py-2 hover:text-secondary transition duration-300">Blog</a>
+      <a href="#" class="block text-white px-3 py-2 hover:text-secondary transition duration-300">Services</a>
+      <a href="#" class="block text-white px-3 py-2 hover:text-secondary transition duration-300">Contact Us</a>
+        </div>
+    </nav>
+
+    <div class="absolute inset-0 bg-gradient-to-r from-primary/40 to-secondary/40"></div>
+
+    <div class="relative z-10 container mx-auto h-full flex flex-col justify-center items-center md:items-start px-6">
+      <h1
+        class="head-h1 uppercase text-5xl md:text-[72px] text-center md:text-left font-bold tracking-wide text-white whitespace-pre-line">
+        Innovate.
+        Code. Repeat.
+      </h1>
+
+      <p class="text-md md:text-xl text-white mt-3">
+        Where creativity meets code.
+      </p>
+
+      <a href="#" class="mt-4 inline-flex items-center gap-2 text-white border-2 border-white px-6 py-3 rounded-full
+               hover:bg-gradient-to-r hover:from-secondary hover:to-primary transition-all duration-300">
+        Get Started
+        <svg class="w-6 h-6 transition-transform duration-300 group-hover:translate-x-2" fill="none"
+          stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- CARDS SECTION -->
+  <section class="mt-10">
+    <div class="container mx-auto px-4">
+      <h2 class="text-center text-2xl md:text-4xl text-white font-bold py-6 rounded-full
+                 bg-gradient-to-r from-primary to-secondary">
+        Welcome To Regur Technology Solutions!
+      </h2>
+
+      <div class="mt-8 flex flex-col md:flex-row gap-6 text-center">
+
+        <!-- CARD -->
+        <div class="bg-danger p-6 rounded-lg shadow-custom-lg hover:-translate-y-2 transition">
+          <h3 class="text-2xl font-bold text-primary">Our Services</h3>
+          <p class="mt-3 md:text-lg">
+            We provide top-notch tech solutions with focus on quality and innovation.
+          </p>
+          <a href="#"
+            class="inline-block mt-4 text-white px-6 py-3 rounded-full
+                            bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary transition">
+            Learn More
+          </a>
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-danger p-6 rounded-lg shadow-custom-lg hover:-translate-y-2 transition">
+          <h3 class="text-2xl font-bold text-primary">Our Services</h3>
+          <p class="mt-3 md:text-lg">
+            We provide top-notch tech solutions with focus on quality and innovation.
+          </p>
+          <a href="#"
+            class="inline-block mt-4 text-white px-6 py-3 rounded-full
+                            bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary transition">
+            Learn More
+          </a>
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-danger p-6 rounded-lg shadow-custom-lg hover:-translate-y-2 transition">
+          <h3 class="text-2xl font-bold text-primary">Our Services</h3>
+          <p class="mt-3 md:text-lg">
+            We provide top-notch tech solutions with focus on quality and innovation.
+          </p>
+          <a href="#"
+            class="inline-block mt-4 text-white px-6 py-3 rounded-full
+                            bg-gradient-to-r from-primary to-secondary hover:from-secondary hover:to-primary transition">
+            Learn More
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="mt-16 bg-highlight py-16">
+    <div class="container mx-auto flex flex-col md:flex-row items-center gap-10 px-6">
+      <div class="overflow-hidden h-[500px] w-full md:w-1/2   rounded-lg hover:scale-105 ">
+        <img src="../tailwind-practice/images/about-us-image.jpg"
+          class="w-full h-full object-cover hover:scale-105 transition-transform duration-300 ease-in-out ">
+      </div>
+      <div class="md:w-1/2 text-center">
+        <h2 class="text-3xl md:text-5xl font-extrabold text-primary text-start">About Us</h2>
+        <p class="mt-6 md:text-xl text-slate leading-6 text-start">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas felis felis, vulputate sit amet mauris et,
+          semper aliquam ligula. Integer efficitur tellus metus, sed feugiat leo posuere ac. Morbi vitae tincidunt
+          malesuada massa.
+        </p>
+        <p class="mt-6 md:text-xl text-slate leading-6 text-start">
+          Maecenas felis felis, vulputate sit amet mauris et, semper aliquam ligula. Integer efficitur tellus metus, sed
+          feugiat leo posuere ac. Morbi vitae tincidunt mi, et malesuada massa.
+        </p>
+        <div class="learn-more-wrap text-start mt-5">
+          <a class="text-green-950 decoration-green-600 underline underline-offset-7 text-xl text-green-600  font-bold inline-block transition-transform duration-300 hover:scale-105 "
+            href="#">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs we Offer section -->
+
+  <section class="programs-offers">
+    <div class="container mx-auto mt-20">
+      <h2 class="text-center uppercase text-primary  text-3xl md:text-[45px] font-extrabold">programs we offer</h2>
+
+      <p class="mt-6 text-sm  md:text-lg text-gray-800 max-w-xl  md:max-w-4xl mx-auto text-center px-3">
+        Maecenas felis felis, vulputate sit amet mauris et, semper aliquam ligula. Integer efficitur tellus metus, sed
+        feugiat leo posuere ac. Morbi vitae tincidunt mi, et malesuada massa.
+      </p>
+
+
+      <div class="2-img-card-wrap flex flex-col md:flex-row  gap-9 mt-20">
+
+        <!-- 1st img card -->
+
+        <div
+          class=" shadow-lg img-card-1 w-full md:w-1/2 p-5 transition duration-300 hover:border-2 hover:border-primary">
+          <div class="overflow-hidden">
+            <img src="../tailwind-practice/images/imagecard01.jpg" alt=""
+              class="w-full mb-5 hover:scale-105 transition-transform duration-300 ease-in-out object-cover overflow-hidden">
+          </div>
+
+          <h3 class="text-gray-800 hover:text-primary capitalize text-start text-lg md:text-xl font-bold">
+            <a href="#">faculty of science</a>
+          </h3>
+          <p class="mt-4 text-sm  md:text-lg text-slate max-w-lg">
+            Maecenas felis felis, vulputate sit amet mauris et, semper aliquam ligula. Integer efficitur tellus metus,
+            sed feugiat leo posuere ac. Morbi vitae tincidunt mi, et malesuada massa.
+          </p>
+          <div class="learn-more-wrap text-start mt-5">
+            <a class="text-green-950 decoration-green-600 underline underline-offset-7 text-xl text-green-600  font-bold inline-block transition-transform duration-300 hover:scale-105 "
+              href="#">Learn More</a>
+          </div>
+        </div>
+
+        <!-- 2nd img card -->
+
+        <div class=" shadow-lg img-card-1 w-full md:w-1/2 p-5 duration-300 hover:border-2 hover:border-primary">
+          <div class="overflow-hidden">
+            <img src="../tailwind-practice/images/imagecard02.jpg" alt=""
+              class="w-full mb-5 hover:scale-105 transition-transform duration-300 ease-in-out object-cover overflow-hidden">
+          </div>
+
+          <h3 class="text-gray-800 hover:text-primary capitalize text-start text-lg md:text-xl font-bold">
+            <a href="#">faculty of science</a>
+          </h3>
+          <p class="mt-4 text-sm  md:text-lg text-slate max-w-lg ">
+            Maecenas felis felis, vulputate sit amet mauris et, semper aliquam ligula. Integer efficitur tellus metus,
+            sed feugiat leo posuere ac. Morbi vitae tincidunt mi, et malesuada massa.
+          </p>
+          <div class="learn-more-wrap text-start mt-5">
+            <a class="text-green-950 decoration-green-600 underline underline-offset-7 text-xl text-green-600  font-bold inline-block transition-transform duration-300 hover:scale-105 "
+              href="#">Learn More</a>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- slider section start -->
+
+  <section class="brand-carousel py-10 bg-white">
+    <div class="container mx-auto mt-25">
+      <h2 class="text-center uppercase text-secondary text-3xl md:text-[45px] font-extrabold">Our Partners</h2>
+      <p class="mt-6 text-sm md:text-lg text-gray-800 max-w-xl md:max-w-4xl mx-auto text-center px-3">
+        Maecenas felis felis, vulputate sit amet mauris et, semper aliquam ligula. Integer efficitur tellus metus, sed
+        feugiat leo posuere.
+      </p>
+
+      <div class="slick-logos py-10 overflow-hidden">
+        <div><img src="../tailwind-practice/images/slide01.png" alt="" class="h-16 mx-auto object-contain"></div>
+        <div><img src="../tailwind-practice/images/slide02.png" alt="" class="h-16 mx-auto object-contain"></div>
+        <div><img src="../tailwind-practice/images/slide03.png" alt="" class="h-16 mx-auto object-contain"></div>
+        <div><img src="../tailwind-practice/images/slide04.png" alt="" class="h-16 mx-auto object-contain"></div>
+        <div><img src="../tailwind-practice/images/slide01.png" alt="" class="h-16 mx-auto object-contain"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feedback-section bg-gray-200 mt-20">
+    <div class="container mx-auto py-10">
+
+      <div class="main-div flex flex-col md:flex-row gap-10 items-center ">
+
+        <div class="left-div w-full md:w-1/2 px-3">
+
+          <img src="../tailwind-practice/images/feedback image.jpg" alt="">
+        </div>
+
+        <div class="text-wrapper px-3 text-center md:text-start">
+          <h3 class="text-3xl max-w-lg  font-extrabold text-gray-900">TRUSTED BY OVER
+            6000+ STUDENTS
+          </h3>
+
+          <p class="mt-6 md:text-xl text-slate leading-6  max-w-xl text-sm ">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas felis felis, vulputate sit amet mauris et,
+            semper aliquam ligula. Integer efficitur tellus metus, sed feugiat leo posuere ac. Morbi vitae tincidunt
+            malesuada massa.
+          </p>
+          <p class="mt-6 md:text-xl text-slate leading-6  max-w-xl text-sm">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas felis felis, vulputate sit amet mauris et,
+            semper aliquam ligula. Integer efficitur tellus metus, sed feugiat leo posuere ac. Morbi vitae tincidunt
+            malesuada massa.
+          </p>
+          <div class="learn-more-wrap text-center md:text-start mt-5">
+            <a class="text-green-950 decoration-green-600 underline underline-offset-7 text-xl text-green-600  font-bold inline-block transition-transform duration-300 hover:scale-105 "
+              href="#">Learn More</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class=" bg-gradient-to-r from-primary to-secondary text-white py-12">
+    <div class="container mx-auto px-6 md:px-0 max-w-6xl  flex flex-col md:flex-row items-center md:items-start  gap-10   justify-center md:justify-between
+">
+
+      <div class=" w-full md:w-1/3 ">
+        <a href="#" class="inline-block mb-4">
+          <img src="../tailwind-practice/images/logo.svg" alt="Logo" class="h-16">
+        </a>
+        <p class="text-white text-sm max-w-sm">
+          We provide innovative tech solutions and services to help your business grow.
+        </p>
+      </div>
+      <div class="w-full md:w-1/3">
+        <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+        <ul class="space-y-2 ">
+          <li><a href="#" class="hover:text-primary transition-colors text-xl">Home</a></li>
+          <li><a href="#" class="hover:text-primary transition-colors">About Us</a></li>
+          <li><a href="#" class="hover:text-primary transition-colors">Services</a></li>
+          <li><a href="#" class="hover:text-primary transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div class="w-full md:w-1/3">
+        <h3 class="font-bold text-lg mb-4">Follow Us</h3>
+        <div class="flex gap-4 ">
+          <a href="#"><img src="../tailwind-practice/images/communication.svg" alt="communication" class="w-6 h-6 transition-transform duration-300 hover:rotate-y-180"></a>
+          <a href="#" class="transition-transform duration-300 hover:rotate-y-180"><img src="../tailwind-practice/images/instagram.svg" alt="instagram" class="w-6 h-6 transition-transform duration-300 hover:rotate-y-180"></a>
+          <a href="#" class="transition-transform duration-300 hover:rotate-y-180"><img src="../tailwind-practice/images/linkedin.svg" alt="linkedin" class="w-6 h-6 transition-transform duration-300 hover:rotate-y-180"></a>
+          <a href="#" class="transition-transform duration-300 hover:rotate-y-180"><img src="../tailwind-practice/images/twitter.svg" alt="twitter" class="w-6 h-6 transition-transform duration-300 hover:rotate-y-180"></a>
+        </div>
+      </div>
+    </div>
+    <!-- Bottom copyright -->
+    <div class="mt-10 border-t border-white pt-6 text-center text-white text-sm">
+      &copy; 2026 UI Breeze. All rights reserved.
+    </div>
+
+
+
+
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- 1. jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- 2. Slick JS -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+  <!-- 3. Initialization -->
+   <script>
+  const menuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+  <script>
+    $(document).ready(function () {
+      $('.slick-logos').slick({
+        slidesToShow: 5,
+        slidesToScroll: 5,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        infinite: true,
+        arrows: false,
+        dots: false,
+        pauseOnHover: true,
+        responsive: [
+          { breakpoint: 1024, settings: { slidesToShow: 4 } },
+          { breakpoint: 768, settings: { slidesToShow: 3 } },
+          { breakpoint: 480, settings: { slidesToShow: 2 } }
+        ]
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>
