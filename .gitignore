@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+
+# Tailwind generated output
+output.css
+dist/
+
+# Environment variables
+.env
